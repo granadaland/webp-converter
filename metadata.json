@@ -1,0 +1,5 @@
+{
+  "name": "JPG to WebP Converter",
+  "description": "Convert JPG/JPEG images to WebP format in bulk with global quality settings.",
+  "requestFramePermissions": []
+}
